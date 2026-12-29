@@ -1,0 +1,11 @@
+body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: #1c1d26; background: #fff; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { line-height: 1.2; }
+h2 { font-size: 1.1rem; margin-top: 2rem; }
+a { color: #5b3df5; }
+.kecil { font-size: .875rem; color: #6b6d7c; }
+@media (prefers-color-scheme: dark) {
+  body { color: #e8eaf2; background: #0b0d14; }
+  a { color: #a99bff; }
+  .kecil { color: #9a9db0; }
+}
